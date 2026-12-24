@@ -1,0 +1,10 @@
+MULTIPLEVERSIONS
+    Single
+VERSIONS
+    name: Main
+    releases:
+        6.7.0
+        6.7.3
+        6.8.0
+        6.10.0
+        6.11.0
