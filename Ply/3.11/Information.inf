@@ -1,13 +1,13 @@
 NAME
-    Packaging
+    Ply
 VERSION
-    25.0.0
+    3.11
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Interprets Python package versions, dependency requirements and compatibility tags.
+    Generates lexical analysers and grammar parsers from rules written in Python.
 WEBSITE
-    https://pypi.org/project/packaging/
+    https://pypi.org/project/ply/
 OPTIONS
     name: Python-3.12
     description: Enable python-3.12 support

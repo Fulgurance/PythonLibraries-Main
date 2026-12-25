@@ -1,13 +1,13 @@
 NAME
-    Ply
+    Python-Gettext
 VERSION
-    3.11.0
+    5.0
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Generates lexical analysers and grammar parsers from rules written in Python.
+    Compiles gettext translation catalogues and handles message contexts in Python.
 WEBSITE
-    https://pypi.org/project/ply/
+    https://pypi.org/project/python-gettext/
 OPTIONS
     name: Python-3.12
     description: Enable python-3.12 support

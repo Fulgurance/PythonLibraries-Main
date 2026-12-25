@@ -1,13 +1,13 @@
 NAME
-    Python-Gettext
+    Packaging
 VERSION
-    5.0.0
+    25.0
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Compiles gettext translation catalogues and handles message contexts in Python.
+    Interprets Python package versions, dependency requirements and compatibility tags.
 WEBSITE
-    https://pypi.org/project/python-gettext/
+    https://pypi.org/project/packaging/
 OPTIONS
     name: Python-3.12
     description: Enable python-3.12 support
