@@ -12,9 +12,9 @@ DEPENDENCIES
     @QtLibraries-Main:Qtbase[6]>=6.10.0 ~ <6.11.0
     @QtLibraries-Main:Qttools[6]>=6.10.0
     @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
-    @ProgrammingLanguages-Main:Llvm>=0.0.0(Clang)
-    @ProgrammingTools-Main:Cmake>=0.0.0
-    @ProgrammingTools-Main:Ninja>=0.0.0
+    @ProgrammingLanguages-Main:Llvm(Clang)
+    @ProgrammingTools-Main:Cmake
+    @ProgrammingTools-Main:Ninja
 OPTIONS
     name: Python-3.12
     description: Enable python-3.12 support
