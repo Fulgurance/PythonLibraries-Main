@@ -10,9 +10,11 @@ WEBSITE
     https://pypi.org/project/PyQt6-WebEngine/
 DEPENDENCIES
     @QtLibraries-Main:Qtwebengine>=6.10.0 ~ <6.11.0
+
     @QtLibraries-Main:Qtwebchannel>=6.10.0 ~ <6.11.0
 BUILDDEPENDENCIES
     @QtLibraries-Main:Qtwebengine>=6.10.0 ~ <6.11.0
+
     @QtLibraries-Main:Qtwebchannel>=6.10.0 ~ <6.11.0
 OPTIONS
     name: Python-3.12
